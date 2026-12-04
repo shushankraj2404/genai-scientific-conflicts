@@ -1,0 +1,21 @@
+{
+  "pair_id": "rajprakash-pair2",
+  "domain": "computer science",
+  "paper_a": {
+    "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+    "authors": "Jason Wei, Xuezhi Wang, Dale Schuurmans, Maarten Bosma, Brian Ichter, Fei Xia, Ed Chi, Quoc Le, Denny Zhou",
+    "year": 2022,
+    "doi_or_url": "https://arxiv.org/abs/2201.11903"
+  },
+  "paper_b": {
+    "title": "Mind Your Step (by Step): Chain-of-Thought can Reduce Performance on Tasks where Thinking Makes Humans Worse",
+    "authors": "Ryan Liu, Jiayi Geng, Joshua C. Peterson, Ilia Sucholutsky, Thomas L. Griffiths",
+    "year": 2024,
+    "doi_or_url": "https://arxiv.org/abs/2410.21333"
+  },
+  "conflicting_claim": "Generating step-by-step Chain-of-Thought (CoT) rationales consistently improves Large Language Model task accuracy.",
+  "conflict_type": "definition_scope_mismatch",
+  "evidence_a": "Section 3, Figure 4 and Table 1: CoT prompting yields substantial accuracy gains on GSM8K, SVAMP, and MAWPS arithmetic and symbolic reasoning benchmarks.",
+  "evidence_b": "Section 3, Figure 2 and Table 1: Zero-shot and few-shot CoT significantly reduce accuracy on implicit statistical learning, visual/spatial recognition, and pattern classification tasks.",
+  "explanation": "Paper A demonstrates major accuracy gains from CoT on multi-step symbolic and arithmetic reasoning tasks. Paper B shows that CoT degrades accuracy on tasks relying on implicit pattern recognition or associative memory, meaning CoT effectiveness depends on the cognitive scope of the task."
+}

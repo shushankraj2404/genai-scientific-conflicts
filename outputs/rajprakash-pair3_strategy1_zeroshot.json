@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Paper A asserts that large language models exhibit unpredictable emergent abilities that cannot be predicted by scaling smaller models, whereas Paper B argues that such apparent emergents are artifacts of metric choice and disappear with appropriate metrics.",
+  "conflict_type": "methodological_disagreement",
+  "explanation": "The disagreement stems from differing methodological interpretations of observed performance jumps. Paper A treats the sharp performance changes as genuine emergent phenomena, while Paper B attributes them to nonlinear evaluation metrics and statistical artifacts, suggesting the underlying model behavior scales smoothly."
+}

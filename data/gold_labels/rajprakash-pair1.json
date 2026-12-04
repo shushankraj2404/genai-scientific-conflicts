@@ -1,0 +1,21 @@
+{
+  "pair_id": "rajprakash-pair1",
+  "domain": "computer science",
+  "paper_a": {
+    "title": "Neural Collaborative Filtering",
+    "authors": "Xiangnan He, Lizi Liao, Hanwang Zhang, Liqiang Nie, Xia Hu, Tat-Seng Chua",
+    "year": 2017,
+    "doi_or_url": "https://arxiv.org/abs/1708.05031"
+  },
+  "paper_b": {
+    "title": "Neural Collaborative Filtering vs. Matrix Factorization Revisited",
+    "authors": "Steffen Rendle, Walid Krichene, Li Zhang, John Anderson",
+    "year": 2020,
+    "doi_or_url": "https://arxiv.org/abs/2005.09683"
+  },
+  "conflicting_claim": "Multi-layer perceptron-based Neural Collaborative Filtering (NeuMF) outperforms standard dot-product Matrix Factorization on implicit feedback recommendation tasks.",
+  "conflict_type": "replication_failure",
+  "evidence_a": "Section 4.3, Table 3: NeuMF outperforms matrix factorization baselines (eALS and BPR) on HR@10 and NDCG@10 across MovieLens and Pinterest datasets.",
+  "evidence_b": "Section 3.2, Table 1 and Table 2: With proper hyperparameter selection, simple dot-product Matrix Factorization outperforms NeuMF on the same MovieLens and Pinterest benchmarks.",
+  "explanation": "Paper A claims neural architectures capture non-linear user-item interactions better than simple dot products. Paper B repeats the evaluation on the same datasets and shows that a properly tuned dot-product baseline beats NeuMF, demonstrating that the reported neural advantage resulted from under-tuned baselines."
+}

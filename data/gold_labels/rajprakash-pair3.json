@@ -1,0 +1,21 @@
+{
+  "pair_id": "rajprakash-pair3",
+  "domain": "computer science",
+  "paper_a": {
+    "title": "Emergent Abilities of Large Language Models",
+    "authors": "Jason Wei, Yi Tay, Rishi Bommasani, Colin Raffel, Barret Zoph, Sebastian Borgeaud, Dani Yogatama, Maarten Bosma, Denny Zhou, Donald Metzler, Ed H. Chi, Tatsunori Hashimoto, Oriol Vinyals, Percy Liang, Jeff Dean, William Fedus",
+    "year": 2022,
+    "doi_or_url": "https://arxiv.org/abs/2206.07682"
+  },
+  "paper_b": {
+    "title": "Are Emergent Abilities of Large Language Models a Mirage?",
+    "authors": "Rylan Schaeffer, Brando Miranda, Sanmi Koyejo",
+    "year": 2023,
+    "doi_or_url": "https://arxiv.org/abs/2304.15004"
+  },
+  "conflicting_claim": "Large Language Models exhibit sharp, unpredictable phase transitions ('emergent abilities') where new capabilities suddenly appear at specific parameter scales.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Section 3, Figure 2: On BIG-Bench tasks such as multi-digit arithmetic and word unscrambling, accuracy remains near zero until a critical FLOPs threshold and then jumps sharply.",
+  "evidence_b": "Section 3, Figure 2 and Figure 3: Replacing discontinuous metrics (exact string match) with continuous metrics (token edit distance or cross-entropy) turns apparent sharp jumps into smooth scaling curves.",
+  "explanation": "Paper A argues that qualitative capabilities emerge unpredictably once models cross a scale threshold. Paper B shows mathematically and empirically on the same model families that these sudden jumps are measurement artifacts caused by discontinuous evaluation metrics rather than fundamental shifts in model behavior."
+}

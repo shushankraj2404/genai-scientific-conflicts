@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Paper A asserts that chain-of-thought prompting consistently boosts performance on a variety of reasoning tasks, achieving state‑of‑the‑art results, whereas Paper B reports that chain‑of‑thought can actually degrade performance on several tasks, especially those where deliberation harms humans.",
+  "conflict_type": "contradictory_results",
+  "explanation": "The two studies present opposing conclusions about the overall effect of CoT prompting. Paper A highlights striking accuracy gains on benchmarks such as GSM8K, while Paper B documents significant accuracy drops on tasks drawn from cognitive psychology where thinking is detrimental. This direct disagreement constitutes a contradictory results conflict."
+}
