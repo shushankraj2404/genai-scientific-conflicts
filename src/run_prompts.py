@@ -55,7 +55,6 @@ def run_experiment():
             f"Paper B Text:\n{pair['paper_b_text']}"
         )
 
-        # Strategy 1: Zero-Shot Direct
         prompt_s1 = (
             "Identify the scientific conflict between Paper A and Paper B based on the text provided. "
             "Return JSON with exactly these keys: 'conflicting_claim', 'conflict_type', and 'explanation' (2-4 sentences).\n\n"
@@ -75,7 +74,6 @@ def run_experiment():
         out_s1.write_text(parsed_s1.model_dump_json(indent=2), encoding="utf-8")
         print(f"Saved {out_s1}")
 
-        # Strategy 2: Structured Evidence Comparison (CoT)
         prompt_s2 = (
             "Analyze the scientific disagreement between Paper A and Paper B step by step:\n"
             "1. Summarize Paper A's core claim, methodology, and evaluation setup.\n"
